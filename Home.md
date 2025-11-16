@@ -1,6 +1,6 @@
-Welcome to the CobblemonAlphas wiki!
+Welcome to the Cobblemon Alpha wiki!
 
-Cobblemon Alpha Project introduces Alpha Pokemon from the Legends: Arceus game with some twists! The Alpha will have most of the traits that an Alpha has in the games. This includes:
+Cobblemon Alphas introduces Alpha Pokemon from the Legends: Arceus game with some twists! The Alpha will have most of the traits that an Alpha has in the games. This includes:
 - Appears larger than its non-Alpha counterpart
 - Has 3 perfect IV's (This is configurable via the mod's config file)
 - Will be marked with an icon in the party and PC screens.
