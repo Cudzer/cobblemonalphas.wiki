@@ -16,7 +16,7 @@ All the definitions for extra Alphas should go into the alphas directory. The al
           "level": "15"
         },
         {
-          "species": "Herd member 2 species",
+          "species": "<herd member 2 species>",
           "level": "25-30"
         }
       ],
