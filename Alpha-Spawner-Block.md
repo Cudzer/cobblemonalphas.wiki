@@ -10,5 +10,9 @@ From version 1.2 onwards, you can also specify the alpha that will be spawned fr
 ```
 /give @p cobblemonalphas:alpha_spawner[minecraft:custom_data={AlphaId:"cobblemonalphas:alpha_charizard"}] 
 ```
+
+This command will give you a spawner block that will always spawn an Alpha Charizard. Datapack alphas are also supported with this command. You will just need to specify your namespace instead of cobblemonalphas:
+
+`[minecraft:custom_data={AlphaId:"<your_datapack_namespace>:<your_custom_alpha>"}]`
 ***
 If you are in **creative** or **spectator** mode the spawner trigger will not happen
